@@ -1,0 +1,13 @@
+[
+  { "id": 1, "email": "Mohamed hossam@123", "password": "Mohamed hossam@123" },
+  {
+    "id": 2,
+    "email": "mohamed@test.com",
+    "password": "$2b$12$tjCw8jVCeMbgQoWeGmHBTOw9sxTbWYoZdvvUTXtt1W5LVMrdqIQ32"
+  },
+  {
+    "id": 3,
+    "email": "tarekhassan@test.com",
+    "password": "$2b$12$M4ddTHof6Rd0rVxQCYkdJ.Tk7PaaOHKyolFHobaIbZF6chcjYsNHK"
+  }
+]
